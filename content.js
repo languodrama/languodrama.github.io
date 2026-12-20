@@ -15,7 +15,7 @@ window.siteContent = {
   ],
   emailTitle: "发送邮件获得最新地址",
   email: "languodrama@gmail.com",
-  permanentTitle: "永久地址",
+  permanentTitle: "永久地址【需要翻墙】",
   permanentLinks: [
     "https://languoduanju.com",
     "https://languo.men"
