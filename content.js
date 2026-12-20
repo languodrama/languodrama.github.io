@@ -10,15 +10,15 @@ window.siteContent = {
   releaseTitle: "地址发布页\n请收藏以下地址",
   releaseLinks: [
     "https://languodrama.github.io/",
-    "https://languoai.github.io/",
-    "https://languoai.pages.dev/"
+    "https://languoa.com/",
+    "https://https://t.me/languodrama/"
   ],
   emailTitle: "发送邮件获得最新地址",
-  email: "languoai88@gmail.com",
+  email: "languodrama@gmail.com",
   permanentTitle: "永久地址",
   permanentLinks: [
-    "https://languodrama.com",
-    "https://languotv.com"
+    "https://languoduanju.com",
+    "https://languo.men"
   ],
   noticeTitle: "注意事项",
   notices: [
