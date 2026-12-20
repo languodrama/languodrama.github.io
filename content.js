@@ -9,9 +9,9 @@ window.siteContent = {
   latestHint: "请使用 HTTPS 协议访问蓝果短剧",
   releaseTitle: "地址发布页\n请收藏以下地址",
   releaseLinks: [
-    "https://languodrama.github.io/",
-    "https://languoa.com/",
-    "https://https://t.me/languodrama/"
+    "https://languodrama.github.io",
+    "https://languoa.com",
+    "https://t.me/languodrama"
   ],
   emailTitle: "发送邮件获得最新地址",
   email: "languodrama@gmail.com",
